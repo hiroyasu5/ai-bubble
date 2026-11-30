@@ -1234,6 +1234,19 @@
     "optics": 14,
     "power": 55
    }
+  },
+  "2026-11-30": {
+   "escape": 3,
+   "layers": {
+    "dc": 0,
+    "demand": 50,
+    "fab": 21,
+    "gpu": 29,
+    "grid": 36,
+    "memory": 14,
+    "optics": 7,
+    "power": 55
+   }
   }
  },
  "version": "v1"
