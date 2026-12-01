@@ -1,11 +1,6 @@
 {
-  "composite_level": "orange",
+  "composite_level": "yellow",
   "daily": {
-    "2024-11-11": {
-      "hy_oas_bps": 263.0,
-      "ig_oas_bps": 77.0,
-      "single_b_oas_bps": 258.0
-    },
     "2024-11-12": {
       "hy_oas_bps": 261.0,
       "ig_oas_bps": 77.0,
@@ -4885,6 +4880,8 @@
       "breadth_coverage": 100.0,
       "cw_b200_od_node": 68.8,
       "cw_b200_spot_node": 34.11,
+      "hy_oas_bps": 360.0,
+      "ig_oas_bps": 96.0,
       "me_90d_pt": -21.1,
       "me_n": 9,
       "px_ret90_med": -24.8,
@@ -4893,7 +4890,9 @@
       "rev_up_n": 8,
       "sd_b200_rental": 5.45,
       "sd_h100_rental": 2.53,
-      "sd_h200_rental": 3.1
+      "sd_h200_rental": 3.1,
+      "single_b_oas_bps": 395.0,
+      "ust7y_bps": 483.0
     },
     "2026-12-01": {
       "breadth200_hyperscaler": 60.0,
@@ -4909,6 +4908,27 @@
       "me_90d_pt": -12.3,
       "me_n": 9,
       "px_ret90_med": -17.1,
+      "rev_down_n": 3,
+      "rev_total_n": 12,
+      "rev_up_n": 8,
+      "sd_b200_rental": 5.45,
+      "sd_h100_rental": 2.53,
+      "sd_h200_rental": 3.1
+    },
+    "2026-12-02": {
+      "breadth200_hyperscaler": 60.0,
+      "breadth200_neocloud": 0.0,
+      "breadth200_network": 40.0,
+      "breadth200_power": 0.0,
+      "breadth200_semi": 16.7,
+      "breadth_200_pct": 25.0,
+      "breadth_50_pct": 16.7,
+      "breadth_coverage": 100.0,
+      "cw_b200_od_node": 115.04,
+      "cw_b200_spot_node": 40.08,
+      "me_90d_pt": -11.4,
+      "me_n": 9,
+      "px_ret90_med": -16.0,
       "rev_down_n": 3,
       "rev_total_n": 12,
       "rev_up_n": 8,
@@ -6274,6 +6294,20 @@
       "NVDA": 16.6053,
       "ORCL": 11.0588,
       "VRT": 9.9061
+    },
+    "2026-12-02": {
+      "AMD": 17.607,
+      "AMZN": 10.6704,
+      "APLD": -0.7144,
+      "AVGO": 19.3265,
+      "CRWV": -3.5991,
+      "GOOGL": 14.8973,
+      "META": 33.7359,
+      "MSFT": 24.2278,
+      "NBIS": -5.3059,
+      "NVDA": 16.6053,
+      "ORCL": 11.0588,
+      "VRT": 9.9061
     }
   },
   "events": [
@@ -6818,10 +6852,34 @@
       "name": "複合判定",
       "to": "orange",
       "value": "警戒: 2グループが同時悪化"
+    },
+    {
+      "date": "2026-12-02",
+      "from": "orange",
+      "key": "hy_oas",
+      "name": "HY OAS",
+      "to": "yellow",
+      "value": "360bp"
+    },
+    {
+      "date": "2026-12-02",
+      "from": "orange",
+      "key": "composite",
+      "name": "複合判定",
+      "to": "yellow",
+      "value": "1グループのみ悪化 (企業固有要因/ノイズの可能性): Compute価格"
+    },
+    {
+      "date": "2026-12-02",
+      "from": "Stage 5",
+      "key": "stage",
+      "name": "Stage",
+      "to": "Stage 4",
+      "value": "Leaning Stage 4 — Fundamental rollover (Bookings/Utilization悪化)"
     }
   ],
   "last_summary_date": "2026-11-30",
-  "last_updated": "2026-12-01T20:47:41+09:00",
+  "last_updated": "2026-12-02T08:17:38+09:00",
   "levels": {
     "aep_load": "green",
     "apld_mw": "green",
@@ -6831,7 +6889,7 @@
     "dlr_rent": "green",
     "financing": "green",
     "gpu_price": "green",
-    "hy_oas": "orange",
+    "hy_oas": "yellow",
     "hyperscalers": "green",
     "liquidity": "unknown",
     "market_breadth": "red",
@@ -6869,5 +6927,5 @@
     "VRT-2026-10-28-pre1": "2026-10-27",
     "VRT-2026-10-28-pre7": "2026-10-21"
   },
-  "stage": 5
+  "stage": 4
 }
