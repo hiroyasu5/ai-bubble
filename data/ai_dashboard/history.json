@@ -4910,7 +4910,8 @@
       "sd_b200_rental": 5.45,
       "sd_h100_rental": 2.53,
       "sd_h200_rental": 3.1,
-      "single_b_oas_bps": 386.0
+      "single_b_oas_bps": 386.0,
+      "ust7y_bps": 496.0
     },
     "2026-12-02": {
       "breadth200_hyperscaler": 60.0,
@@ -4940,13 +4941,13 @@
       "breadth200_power": 0.0,
       "breadth200_semi": 16.7,
       "breadth_200_pct": 29.2,
-      "breadth_50_pct": 20.8,
+      "breadth_50_pct": 16.7,
       "breadth_coverage": 100.0,
       "cw_b200_od_node": 115.04,
       "cw_b200_spot_node": 40.08,
-      "me_90d_pt": -12.5,
+      "me_90d_pt": -13.6,
       "me_n": 9,
-      "px_ret90_med": -20.0,
+      "px_ret90_med": -19.7,
       "rev_down_n": 2,
       "rev_total_n": 12,
       "rev_up_n": 7,
@@ -6911,7 +6912,7 @@
     }
   ],
   "last_summary_date": "2026-11-30",
-  "last_updated": "2026-12-03T03:15:23+09:00",
+  "last_updated": "2026-12-03T13:25:24+09:00",
   "levels": {
     "aep_load": "green",
     "apld_mw": "green",

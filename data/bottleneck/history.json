@@ -1277,12 +1277,12 @@
   "2026-12-03": {
    "escape": 2,
    "layers": {
-    "dc": 10,
+    "dc": 0,
     "demand": 60,
-    "fab": 14,
+    "fab": 7,
     "gpu": 41,
     "grid": 48,
-    "memory": 7,
+    "memory": 14,
     "optics": 46,
     "power": 68
    }
