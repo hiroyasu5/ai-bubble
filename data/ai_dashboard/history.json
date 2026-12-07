@@ -4956,6 +4956,8 @@
       "breadth_coverage": 100.0,
       "cw_b200_od_node": 115.04,
       "cw_b200_spot_node": 40.08,
+      "hy_oas_bps": 355.0,
+      "ig_oas_bps": 94.0,
       "me_90d_pt": -11.3,
       "me_n": 9,
       "px_ret90_med": -20.3,
@@ -4964,7 +4966,8 @@
       "rev_up_n": 7,
       "sd_b200_rental": 5.45,
       "sd_h100_rental": 2.53,
-      "sd_h200_rental": 3.1
+      "sd_h200_rental": 3.1,
+      "single_b_oas_bps": 388.0
     },
     "2026-12-05": {
       "breadth200_hyperscaler": 40.0,
@@ -5025,6 +5028,27 @@
       "rev_down_n": 1,
       "rev_total_n": 11,
       "rev_up_n": 5,
+      "sd_b200_rental": 5.45,
+      "sd_h100_rental": 2.53,
+      "sd_h200_rental": 3.1
+    },
+    "2026-12-08": {
+      "breadth200_hyperscaler": 60.0,
+      "breadth200_neocloud": 0.0,
+      "breadth200_network": 40.0,
+      "breadth200_power": 0.0,
+      "breadth200_semi": 0.0,
+      "breadth_200_pct": 20.8,
+      "breadth_50_pct": 4.2,
+      "breadth_coverage": 100.0,
+      "cw_b200_od_node": 115.04,
+      "cw_b200_spot_node": 40.08,
+      "me_90d_pt": -15.7,
+      "me_n": 9,
+      "px_ret90_med": -27.8,
+      "rev_down_n": 1,
+      "rev_total_n": 12,
+      "rev_up_n": 6,
       "sd_b200_rental": 5.45,
       "sd_h100_rental": 2.53,
       "sd_h200_rental": 3.1
@@ -6470,6 +6494,20 @@
       "NBIS": -5.2904,
       "NVDA": 16.6053,
       "ORCL": 11.0588
+    },
+    "2026-12-08": {
+      "AMD": 17.6062,
+      "AMZN": 10.6705,
+      "APLD": -0.7144,
+      "AVGO": 19.2739,
+      "CRWV": -3.5341,
+      "GOOGL": 14.8971,
+      "META": 33.7966,
+      "MSFT": 24.2636,
+      "NBIS": -5.2904,
+      "NVDA": 16.6053,
+      "ORCL": 11.0588,
+      "VRT": 9.9061
     }
   },
   "events": [
@@ -7041,7 +7079,7 @@
     }
   ],
   "last_summary_date": "2026-12-07",
-  "last_updated": "2026-12-07T13:16:48+09:00",
+  "last_updated": "2026-12-08T01:27:59+09:00",
   "levels": {
     "aep_load": "green",
     "apld_mw": "green",
