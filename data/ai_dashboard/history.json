@@ -5120,12 +5120,12 @@
       "breadth_coverage": 100.0,
       "cw_b200_od_node": 115.04,
       "cw_b200_spot_node": 40.08,
-      "me_90d_pt": -20.8,
+      "me_90d_pt": -31.6,
       "me_n": 9,
       "px_ret90_med": -26.8,
-      "rev_down_n": 2,
+      "rev_down_n": 1,
       "rev_total_n": 12,
-      "rev_up_n": 5,
+      "rev_up_n": 6,
       "sd_b200_rental": 5.45,
       "sd_h100_rental": 2.53,
       "sd_h200_rental": 3.1
@@ -6629,18 +6629,18 @@
       "VRT": 9.9061
     },
     "2026-12-12": {
-      "AMD": 17.6062,
-      "AMZN": 10.6705,
+      "AMD": 17.6388,
+      "AMZN": 10.6917,
       "APLD": -0.7144,
-      "AVGO": 19.2739,
-      "CRWV": -3.5341,
-      "GOOGL": 14.8971,
-      "META": 33.7966,
+      "AVGO": 30.6615,
+      "CRWV": -3.2649,
+      "GOOGL": 14.8896,
+      "META": 33.73,
       "MSFT": 24.2636,
       "NBIS": -5.2904,
-      "NVDA": 16.6053,
-      "ORCL": 11.0588,
-      "VRT": 9.9061
+      "NVDA": 16.6531,
+      "ORCL": 11.0399,
+      "VRT": 9.9133
     }
   },
   "events": [
@@ -7236,7 +7236,7 @@
     }
   ],
   "last_summary_date": "2026-12-07",
-  "last_updated": "2026-12-12T06:33:32+09:00",
+  "last_updated": "2026-12-12T21:21:55+09:00",
   "levels": {
     "aep_load": "green",
     "apld_mw": "green",
