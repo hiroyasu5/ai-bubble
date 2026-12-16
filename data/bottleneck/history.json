@@ -1446,13 +1446,13 @@
   "2026-12-16": {
    "escape": 3,
    "layers": {
-    "dc": 10,
+    "dc": 0,
     "demand": 53,
     "fab": 14,
     "gpu": 34,
-    "grid": 36,
+    "grid": 29,
     "memory": 7,
-    "optics": 54,
+    "optics": 61,
     "power": 75
    }
   }
