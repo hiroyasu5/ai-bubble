@@ -1461,10 +1461,10 @@
    "layers": {
     "dc": 10,
     "demand": 53,
-    "fab": 21,
-    "gpu": 27,
+    "fab": 14,
+    "gpu": 34,
     "grid": 36,
-    "memory": 7,
+    "memory": 20,
     "optics": 54,
     "power": 75
    }
