@@ -1473,13 +1473,13 @@
    "escape": 3,
    "layers": {
     "dc": 10,
-    "demand": 53,
+    "demand": 73,
     "fab": 14,
-    "gpu": 34,
-    "grid": 36,
+    "gpu": 46,
+    "grid": 41,
     "memory": 20,
-    "optics": 54,
-    "power": 75
+    "optics": 73,
+    "power": 88
    }
   }
  },
