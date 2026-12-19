@@ -5246,20 +5246,20 @@
       "sd_h200_rental": 3.1
     },
     "2026-12-19": {
-      "breadth200_hyperscaler": 40.0,
+      "breadth200_hyperscaler": 60.0,
       "breadth200_neocloud": 20.0,
       "breadth200_network": 40.0,
-      "breadth200_power": 0.0,
+      "breadth200_power": 33.3,
       "breadth200_semi": 50.0,
-      "breadth_200_pct": 33.3,
-      "breadth_50_pct": 41.7,
+      "breadth_200_pct": 41.7,
+      "breadth_50_pct": 54.2,
       "breadth_coverage": 100.0,
       "cw_b200_od_node": 115.04,
       "cw_b200_spot_node": 40.08,
-      "me_90d_pt": -20.1,
+      "me_90d_pt": -19.3,
       "me_n": 9,
-      "px_ret90_med": -19.3,
-      "rev_down_n": 2,
+      "px_ret90_med": -18.8,
+      "rev_down_n": 3,
       "rev_total_n": 12,
       "rev_up_n": 5,
       "sd_b200_rental": 5.45,
@@ -6863,17 +6863,17 @@
       "VRT": 9.9133
     },
     "2026-12-19": {
-      "AMD": 17.6388,
-      "AMZN": 10.6921,
+      "AMD": 17.6406,
+      "AMZN": 10.6906,
       "APLD": -0.7144,
       "AVGO": 30.6959,
       "CRWV": -3.2588,
-      "GOOGL": 14.8878,
-      "META": 33.73,
-      "MSFT": 24.2636,
+      "GOOGL": 14.8888,
+      "META": 33.7093,
+      "MSFT": 24.2635,
       "NBIS": -5.2904,
-      "NVDA": 16.6517,
-      "ORCL": 11.0399,
+      "NVDA": 16.6224,
+      "ORCL": 10.8535,
       "VRT": 9.9133
     }
   },
@@ -7475,10 +7475,18 @@
       "name": "AI Market Breadth",
       "to": "orange",
       "value": "200DMA上 33% / 50DMA上 42%"
+    },
+    {
+      "date": "2026-12-19",
+      "from": "green",
+      "key": "revision_breadth",
+      "name": "EPS Revision Breadth",
+      "to": "yellow",
+      "value": "Net +17% / 上方 5・変化なし 4・下方 3 (12社)"
     }
   ],
   "last_summary_date": "2026-12-14",
-  "last_updated": "2026-12-19T11:11:00+09:00",
+  "last_updated": "2026-12-19T19:28:06+09:00",
   "levels": {
     "aep_load": "green",
     "apld_mw": "green",
@@ -7496,7 +7504,7 @@
     "nbis_commitments": "green",
     "orcl_rpo": "unknown",
     "power_forecast": "unknown",
-    "revision_breadth": "green",
+    "revision_breadth": "yellow",
     "spot_ratio": "orange"
   },
   "market_level": "yellow",
