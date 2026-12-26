@@ -1,12 +1,6 @@
 {
   "composite_level": "yellow",
   "daily": {
-    "2024-12-05": {
-      "hy_oas_bps": 266.0,
-      "ig_oas_bps": 81.0,
-      "single_b_oas_bps": 263.0,
-      "ust7y_bps": 412.0
-    },
     "2024-12-06": {
       "hy_oas_bps": 267.0,
       "ig_oas_bps": 81.0,
@@ -5379,6 +5373,27 @@
       "sd_b200_rental": 5.45,
       "sd_h100_rental": 2.53,
       "sd_h200_rental": 3.1
+    },
+    "2026-12-26": {
+      "breadth200_hyperscaler": 60.0,
+      "breadth200_neocloud": 20.0,
+      "breadth200_network": 40.0,
+      "breadth200_power": 66.7,
+      "breadth200_semi": 33.3,
+      "breadth_200_pct": 41.7,
+      "breadth_50_pct": 62.5,
+      "breadth_coverage": 100.0,
+      "cw_b200_od_node": 115.04,
+      "cw_b200_spot_node": 40.08,
+      "me_90d_pt": -14.8,
+      "me_n": 9,
+      "px_ret90_med": -19.3,
+      "rev_down_n": 3,
+      "rev_total_n": 12,
+      "rev_up_n": 2,
+      "sd_b200_rental": 5.45,
+      "sd_h100_rental": 2.53,
+      "sd_h200_rental": 3.1
     }
   },
   "estimates": {
@@ -7073,6 +7088,20 @@
       "NVDA": 16.6224,
       "ORCL": 10.8535,
       "VRT": 9.9285
+    },
+    "2026-12-26": {
+      "AMD": 17.6529,
+      "AMZN": 10.6962,
+      "APLD": -0.9055,
+      "AVGO": 30.6959,
+      "CRWV": -3.2699,
+      "GOOGL": 14.9155,
+      "META": 33.6862,
+      "MSFT": 24.2758,
+      "NBIS": -5.2904,
+      "NVDA": 16.6406,
+      "ORCL": 10.8684,
+      "VRT": 9.9285
     }
   },
   "events": [
@@ -7708,7 +7737,7 @@
     }
   ],
   "last_summary_date": "2026-12-21",
-  "last_updated": "2026-12-25T20:52:50+09:00",
+  "last_updated": "2026-12-26T12:00:28+09:00",
   "levels": {
     "aep_load": "green",
     "apld_mw": "green",
