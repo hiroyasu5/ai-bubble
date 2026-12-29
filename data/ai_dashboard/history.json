@@ -5324,7 +5324,8 @@
       "sd_b200_rental": 5.45,
       "sd_h100_rental": 2.53,
       "sd_h200_rental": 3.1,
-      "single_b_oas_bps": 396.0
+      "single_b_oas_bps": 396.0,
+      "ust7y_bps": 493.0
     },
     "2026-12-24": {
       "breadth200_hyperscaler": 60.0,
@@ -5337,6 +5338,8 @@
       "breadth_coverage": 100.0,
       "cw_b200_od_node": 115.04,
       "cw_b200_spot_node": 40.08,
+      "hy_oas_bps": 353.0,
+      "ig_oas_bps": 96.0,
       "me_90d_pt": -15.3,
       "me_n": 9,
       "px_ret90_med": -19.0,
@@ -5345,7 +5348,9 @@
       "rev_up_n": 2,
       "sd_b200_rental": 5.45,
       "sd_h100_rental": 2.53,
-      "sd_h200_rental": 3.1
+      "sd_h200_rental": 3.1,
+      "single_b_oas_bps": 394.0,
+      "ust7y_bps": 493.0
     },
     "2026-12-25": {
       "breadth200_hyperscaler": 60.0,
@@ -5424,6 +5429,27 @@
       "me_90d_pt": -14.8,
       "me_n": 9,
       "px_ret90_med": -19.3,
+      "rev_down_n": 2,
+      "rev_total_n": 12,
+      "rev_up_n": 2,
+      "sd_b200_rental": 5.45,
+      "sd_h100_rental": 2.53,
+      "sd_h200_rental": 3.1
+    },
+    "2026-12-29": {
+      "breadth200_hyperscaler": 60.0,
+      "breadth200_neocloud": 20.0,
+      "breadth200_network": 40.0,
+      "breadth200_power": 66.7,
+      "breadth200_semi": 33.3,
+      "breadth_200_pct": 41.7,
+      "breadth_50_pct": 58.3,
+      "breadth_coverage": 100.0,
+      "cw_b200_od_node": 115.04,
+      "cw_b200_spot_node": 40.08,
+      "me_90d_pt": -14.8,
+      "me_n": 9,
+      "px_ret90_med": -17.6,
       "rev_down_n": 2,
       "rev_total_n": 12,
       "rev_up_n": 2,
@@ -7166,6 +7192,20 @@
       "NVDA": 16.6406,
       "ORCL": 10.8684,
       "VRT": 9.9285
+    },
+    "2026-12-29": {
+      "AMD": 17.6529,
+      "AMZN": 10.6962,
+      "APLD": -0.9055,
+      "AVGO": 30.6959,
+      "CRWV": -3.2699,
+      "GOOGL": 14.9155,
+      "META": 33.6862,
+      "MSFT": 24.2758,
+      "NBIS": -5.2904,
+      "NVDA": 16.6406,
+      "ORCL": 10.8684,
+      "VRT": 9.9285
     }
   },
   "events": [
@@ -7809,7 +7849,7 @@
     }
   ],
   "last_summary_date": "2026-12-28",
-  "last_updated": "2026-12-28T22:46:54+09:00",
+  "last_updated": "2026-12-29T13:41:07+09:00",
   "levels": {
     "aep_load": "green",
     "apld_mw": "green",
