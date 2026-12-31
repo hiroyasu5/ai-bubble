@@ -1,12 +1,6 @@
 {
-  "composite_level": "yellow",
+  "composite_level": "green",
   "daily": {
-    "2024-12-10": {
-      "hy_oas_bps": 267.0,
-      "ig_oas_bps": 80.0,
-      "single_b_oas_bps": 266.0,
-      "ust7y_bps": 415.00000000000006
-    },
     "2024-12-11": {
       "hy_oas_bps": 264.0,
       "ig_oas_bps": 78.0,
@@ -5445,6 +5439,8 @@
       "breadth_coverage": 100.0,
       "cw_b200_od_node": 115.04,
       "cw_b200_spot_node": 40.08,
+      "hy_oas_bps": 351.0,
+      "ig_oas_bps": 96.0,
       "me_90d_pt": -14.8,
       "me_n": 9,
       "px_ret90_med": -17.6,
@@ -5453,7 +5449,9 @@
       "rev_up_n": 2,
       "sd_b200_rental": 5.45,
       "sd_h100_rental": 2.53,
-      "sd_h200_rental": 3.1
+      "sd_h200_rental": 3.1,
+      "single_b_oas_bps": 391.0,
+      "ust7y_bps": 497.0
     },
     "2026-12-30": {
       "breadth200_hyperscaler": 60.0,
@@ -5469,6 +5467,27 @@
       "me_90d_pt": -17.0,
       "me_n": 9,
       "px_ret90_med": -19.5,
+      "rev_down_n": 2,
+      "rev_total_n": 12,
+      "rev_up_n": 2,
+      "sd_b200_rental": 5.45,
+      "sd_h100_rental": 2.53,
+      "sd_h200_rental": 3.1
+    },
+    "2026-12-31": {
+      "breadth200_hyperscaler": 60.0,
+      "breadth200_neocloud": 20.0,
+      "breadth200_network": 40.0,
+      "breadth200_power": 0.0,
+      "breadth200_semi": 33.3,
+      "breadth_200_pct": 33.3,
+      "breadth_50_pct": 41.7,
+      "breadth_coverage": 100.0,
+      "cw_b200_od_node": 115.04,
+      "cw_b200_spot_node": 40.08,
+      "me_90d_pt": -16.7,
+      "me_n": 9,
+      "px_ret90_med": -20.5,
       "rev_down_n": 2,
       "rev_total_n": 12,
       "rev_up_n": 2,
@@ -7239,6 +7258,20 @@
       "NVDA": 16.6406,
       "ORCL": 10.8684,
       "VRT": 9.9285
+    },
+    "2026-12-31": {
+      "AMD": 17.6529,
+      "AMZN": 10.6962,
+      "APLD": -0.9055,
+      "AVGO": 30.6959,
+      "CRWV": -3.2699,
+      "GOOGL": 14.9155,
+      "META": 33.6862,
+      "MSFT": 24.2758,
+      "NBIS": -5.2904,
+      "NVDA": 16.6406,
+      "ORCL": 10.8684,
+      "VRT": 9.9285
     }
   },
   "events": [
@@ -7879,10 +7912,34 @@
       "name": "HY OAS",
       "to": "green",
       "value": "355bp"
+    },
+    {
+      "date": "2026-12-31",
+      "from": "orange",
+      "key": "spot_ratio",
+      "name": "Spot/On-demand比率 (CW B200)",
+      "to": "green",
+      "value": "0.35 (spot $40.08 / OD $115.04)"
+    },
+    {
+      "date": "2026-12-31",
+      "from": "yellow",
+      "key": "composite",
+      "name": "複合判定",
+      "to": "green",
+      "value": "悪化グループなし (データ不足⚪ 1グループ)"
+    },
+    {
+      "date": "2026-12-31",
+      "from": "Stage 4",
+      "key": "stage",
+      "name": "Stage",
+      "to": "Stage 1",
+      "value": "Leaning Stage 1 — Expansion (需要・利益・CapEx すべて拡大)"
     }
   ],
   "last_summary_date": "2026-12-28",
-  "last_updated": "2026-12-30T21:23:40+09:00",
+  "last_updated": "2026-12-31T12:44:21+09:00",
   "levels": {
     "aep_load": "green",
     "apld_mw": "green",
@@ -7901,7 +7958,7 @@
     "orcl_rpo": "unknown",
     "power_forecast": "unknown",
     "revision_breadth": "yellow",
-    "spot_ratio": "orange"
+    "spot_ratio": "green"
   },
   "market_level": "yellow",
   "reminders_sent": {
@@ -7930,5 +7987,5 @@
     "VRT-2026-10-28-pre1": "2026-10-27",
     "VRT-2026-10-28-pre7": "2026-10-21"
   },
-  "stage": 4
+  "stage": 1
 }
